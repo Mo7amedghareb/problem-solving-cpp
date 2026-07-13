@@ -3,7 +3,6 @@
 A collection of C++ implementations covering fundamental algorithms, data structures, and problem-solving techniques commonly used in competitive programming and technical interviews.
 
 ## Repository Structure
-
 ```
 cpp-problem-solving/
 │
